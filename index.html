@@ -1,0 +1,1921 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =========================================================
+       基本メタ情報（検索エンジン・AI検索最適化 / SEO・LLMO）
+       URL: https://kalifutura.github.io/colorapps/
+       ========================================================= -->
+  <title>ColorApps — 色でアプリを、すぐに見つける｜完全オフライン・広告なしのAndroidアプリ検索ツール</title>
+  <meta name="description" content="アプリの名前が思い出せなくても、アプリアイコンの色から直感的に探せるAndroidアプリ検索ツール「ColorApps」。普段のホーム画面はそのままで使えて、完全無料・完全オフライン・広告なし・ログイン不要。" />
+  <meta name="keywords" content="ColorApps, Android, アプリ検索, アイコン 色, アプリ 探す, アプリ名 忘れた, 色分け, 使用頻度順, オフライン, 広告なし, 無料, find apps by icon color, Android app finder" />
+  <meta name="author" content="kalifutura" />
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0F172A" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://kalifutura.github.io/colorapps/" />
+
+  <!-- =========================================================
+       OGP / SNSシェア設定（Reddit・X・LINE・note等でカード表示）
+       ★ リポジトリにアップロードする画像ファイル名と一致させてください
+       ========================================================= -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ColorApps" />
+  <meta property="og:title" content="ColorApps — 色でアプリを、すぐに見つける | Find Apps by Color, Fast" />
+  <meta property="og:description" content="アプリ名を忘れてもアイコンの色からすぐ探せる、完全オフライン・広告なしのAndroidアプリ検索ツール。100% offline, ad-free Android app finder by icon color." />
+  <meta property="og:url" content="https://kalifutura.github.io/colorapps/" />
+  <meta property="og:image" content="https://kalifutura.github.io/colorapps/colorapps-ogp-ja-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ColorApps — アイコンの色からアプリを探せるAndroidアプリ検索ツール" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter / X Large Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ColorApps — 色でアプリを、すぐに見つける | Find Apps by Color, Fast" />
+  <meta name="twitter:description" content="完全オフライン・広告なし・ホーム画面変更不要。アイコンの色から直感的に探せるAndroidアプリ検索ツール。" />
+  <meta name="twitter:image" content="https://kalifutura.github.io/colorapps/colorapps-ogp-ja-1200x630.png" />
+
+  <!-- ファビコン（Adaptive Iconと同一デザインをインラインSVGで生成） -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='18 18 72 72'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Crect x='18' y='18' width='72' height='72' rx='16'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23c)'%3E%3Crect x='18' y='18' width='72' height='72' fill='%23FFF'/%3E%3Cg transform='rotate(0 54 54)'%3E%3Cpath fill='%23E53935' d='M54,54 L-4.78,-26.90 L112.78,-26.90 Z'/%3E%3C/g%3E%3Cg transform='rotate(72 54 54)'%3E%3Cpath fill='%23FFB300' d='M54,54 L-4.78,-26.90 L112.78,-26.90 Z'/%3E%3C/g%3E%3Cg transform='rotate(144 54 54)'%3E%3Cpath fill='%2343A047' d='M54,54 L-4.78,-26.90 L112.78,-26.90 Z'/%3E%3C/g%3E%3Cg transform='rotate(216 54 54)'%3E%3Cpath fill='%231E88E5' d='M54,54 L-4.78,-26.90 L112.78,-26.90 Z'/%3E%3C/g%3E%3Cg transform='rotate(288 54 54)'%3E%3Cpath fill='%23AB47BC' d='M54,54 L-4.78,-26.90 L112.78,-26.90 Z'/%3E%3C/g%3E%3Cg stroke='%23FFF' stroke-width='3'%3E%3Cpath d='M54,54 L-4.78,-26.90' transform='rotate(0 54 54)'/%3E%3Cpath d='M54,54 L-4.78,-26.90' transform='rotate(72 54 54)'/%3E%3Cpath d='M54,54 L-4.78,-26.90' transform='rotate(144 54 54)'/%3E%3Cpath d='M54,54 L-4.78,-26.90' transform='rotate(216 54 54)'/%3E%3Cpath d='M54,54 L-4.78,-26.90' transform='rotate(288 54 54)'/%3E%3C/g%3E%3Cg fill='%23FFF'%3E%3Cpath d='M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z' transform='rotate(0 54 54)'/%3E%3Cpath d='M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z' transform='rotate(72 54 54)'/%3E%3Cpath d='M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z' transform='rotate(144 54 54)'/%3E%3Cpath d='M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z' transform='rotate(216 54 54)'/%3E%3Cpath d='M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z' transform='rotate(288 54 54)'/%3E%3C/g%3E%3Ccircle cx='54' cy='54' r='8.5' fill='%23D6D6D6'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <!-- =========================================================
+       構造化データ（JSON-LD）
+       Google / Bing / Gemini / ChatGPT / Claude がアプリ情報を正確に理解するための記述
+       ========================================================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "ColorApps",
+        "alternateName": "カラーアップス",
+        "operatingSystem": "Android",
+        "applicationCategory": "UtilitiesApplication",
+        "description": "アプリ名が思い出せなくても、アプリアイコンの色から直感的に探せるAndroid用アプリ検索ツール。普段のホーム画面を変更せずに使え、完全無料・完全オフライン・広告なし・ログイン不要でプライバシーにも配慮しています。Find Android apps fast by their icon color without replacing your home screen. 100% offline, free, no ads, and zero data collection.",
+        "url": "https://kalifutura.github.io/colorapps/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.kalifutura.colorapps",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.kalifutura.colorapps",
+        "image": "https://kalifutura.github.io/colorapps/colorapps-ogp-ja-1200x630.png",
+        "softwareVersion": "1.1.3",
+        "fileSize": "10MB",
+        "inLanguage": ["ja", "en"],
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY"
+        },
+        "featureList": [
+          "アイコンの色による自動分類＆色・明るさ順の表示 (Automatic icon color grouping & hue/brightness sorting)",
+          "色・明るさ順／使用頻度順（直近＋定番バランス型）／名前順の3種ソート (3 sort modes: Hue & Brightness, smart Frecency usage frequency, and Alphabetical)",
+          "漢字の読み・濁点省略・かな⇔英字双方向・イニシャル/略称・ジャンル名対応の高速オフライン文字検索 (Fast offline name search with kanji/kana/romaji cross-matching, abbreviations, subsequence, and category keywords)",
+          "カラフル・多色アイコンの専用グループ対応 (Dedicated group for colorful icons)",
+          "普段のホーム画面を変えずに利用可能 (No home screen replacement required)",
+          "完全オフライン動作・データ収集なし (100% offline, zero data collection)",
+          "完全無料・広告なし・ログイン不要 (Free, ad-free, no login required)",
+          "約10MBの軽量設計 (Lightweight ~10MB app size)"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "kalifutura"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "アプリの名前を完全に忘れてしまっても探せますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。ColorAppsは端末内のアプリアイコンの色を自動で分類し、さらに各グループ内を「色・明るさ順」に並べて表示します。「明るい水色」「濃い紺色」「カラフルなアイコン」のように視覚的な記憶から直感的に探せるほか、名前の一部やジャンル名（銀行・地図・飛行機など）での検索も使えます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "普段使っているホーム画面の配置は変わってしまいますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "いいえ、変わりません。ホーム画面を置き換えるランチャーではなく、普段のホーム画面はそのままに「アプリを探したいときだけ開く」シンプルな検索ツールとして使えます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "インターネット接続やアカウント登録は必要ですか？プライバシーは大丈夫ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "インターネット接続・会員登録・ログインは一切不要です。完全オフラインで動作し、インストールされているアプリ一覧や使用頻度順の記録、検索処理もすべて端末内だけで完結するため、外部サーバーへデータが送信されることはありません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "料金はかかりますか？広告は表示されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "完全無料で、広告表示もありません。容量も約10MBと軽量なため、ストレスなく利用できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I find an Android app if I completely forgot its name?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ColorApps automatically groups your installed apps by icon color and arranges each group by hue and brightness so you can scan visually by shade. Smart offline name and category search is also built in whenever you remember part of the name or app type."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ColorApps replace my default Android home screen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ColorApps works as a standalone app finder that you open only when searching for an app, leaving your existing home screen layout untouched."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "PixelやGalaxyなど、どのメーカーのAndroidスマホでも使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。Google Pixel、Galaxy、Xperia、AQUOSなど、メーカーを問わず幅広いAndroid端末でご利用いただけます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ColorApps work offline and protect my privacy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ColorApps runs 100% offline with no ads, no login, and zero external data transmission. Usage frequency scores and search matching stay strictly on your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ColorApps work on Google Pixel, Samsung Galaxy, and other Android phones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ColorApps works across a wide range of Android devices, including Google Pixel, Samsung Galaxy, Xperia, and more."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* =========================================================
+       カラー変数（ライト / ダークモード対応）
+       ========================================================= */
+    :root {
+      --bg: #f8fafc;
+      --bg-elevated: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --accent: #1e88e5;
+      --accent-hover: #1565c0;
+      --accent-soft: rgba(30, 136, 229, 0.10);
+      --badge-bg: rgba(171, 71, 188, 0.10);
+      --badge-border: rgba(171, 71, 188, 0.28);
+      --badge-text: #7b1fa2;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 12px 30px -8px rgba(15, 23, 42, 0.12), 0 4px 10px -4px rgba(15, 23, 42, 0.06);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+
+      /* ColorApps 5ブランドカラー */
+      --c-red: #E53935;
+      --c-yellow: #FFB300;
+      --c-green: #43A047;
+      --c-blue: #1E88E5;
+      --c-purple: #AB47BC;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0b1120;
+        --bg-elevated: #111827;
+        --bg-subtle: #1e293b;
+        --text: #f8fafc;
+        --text-secondary: #e2e8f0;
+        --text-muted: #94a3b8;
+        --border: #1f2937;
+        --border-strong: #334155;
+        --accent: #38bdf8;
+        --accent-hover: #0ea5e9;
+        --accent-soft: rgba(56, 189, 248, 0.14);
+        --badge-bg: rgba(192, 132, 252, 0.16);
+        --badge-border: rgba(192, 132, 252, 0.34);
+        --badge-text: #e9d5ff;
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+        --shadow-md: 0 16px 36px -10px rgba(0, 0, 0, 0.55);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0b1120;
+      --bg-elevated: #111827;
+      --bg-subtle: #1e293b;
+      --text: #f8fafc;
+      --text-secondary: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border: #1f2937;
+      --border-strong: #334155;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --badge-bg: rgba(192, 132, 252, 0.16);
+      --badge-border: rgba(192, 132, 252, 0.34);
+      --badge-text: #e9d5ff;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 16px 36px -10px rgba(0, 0, 0, 0.55);
+    }
+
+    /* =========================================================
+       日英切り替え（HTML内に両言語を保持しつつ表示を切り替え）
+       ========================================================= */
+    html[data-lang="ja"] .lang-en { display: none !important; }
+    html[data-lang="en"] .lang-ja { display: none !important; }
+
+    /* =========================================================
+       ベーススタイル
+       ========================================================= */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Hiragino Sans", "Yu Gothic UI", "Meiryo", "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* 上部5色アクセントバー */
+    .color-bar {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 5px;
+      width: 100%;
+    }
+    .color-bar span:nth-child(1) { background: var(--c-red); }
+    .color-bar span:nth-child(2) { background: var(--c-yellow); }
+    .color-bar span:nth-child(3) { background: var(--c-green); }
+    .color-bar span:nth-child(4) { background: var(--c-blue); }
+    .color-bar span:nth-child(5) { background: var(--c-purple); }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* =========================================================
+       ヘッダー
+       ========================================================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg-elevated) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      box-shadow: var(--shadow-sm);
+      flex-shrink: 0;
+    }
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-right: 8px;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+    .nav-links a { color: var(--text-secondary); }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .pill-btn:hover {
+      background: var(--bg-subtle);
+      border-color: var(--accent);
+    }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+    }
+
+    /* =========================================================
+       ヒーローセクション
+       ========================================================= */
+    .hero {
+      padding: 48px 0 36px;
+      text-align: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      border: 1px solid var(--badge-border);
+      color: var(--badge-text);
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--c-purple);
+    }
+    .hero-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .hero-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    .hero h1 {
+      margin: 0 auto 14px;
+      max-width: 780px;
+      font-size: clamp(1.85rem, 4.5vw, 2.85rem);
+      font-weight: 800;
+      line-height: 1.28;
+      letter-spacing: -0.025em;
+    }
+    .hero-sub {
+      margin: 0 auto 24px;
+      max-width: 640px;
+      font-size: clamp(0.98rem, 2.2vw, 1.12rem);
+      color: var(--text-secondary);
+    }
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+    .chip i {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 14px;
+      background: var(--text);
+      color: var(--bg-elevated);
+      font-weight: 800;
+      font-size: 0.98rem;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn-primary:hover {
+      text-decoration: none;
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 22px;
+      border-radius: 14px;
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      font-weight: 700;
+      font-size: 0.94rem;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-secondary:hover {
+      text-decoration: none;
+      background: var(--bg-subtle);
+      border-color: var(--accent);
+    }
+
+    /* =========================================================
+       ヒーローバナー画像枠（Reddit / OGP 兼用画像を配置）
+       ========================================================= */
+    .hero-visual {
+      max-width: 860px;
+      margin: 0 auto;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      box-shadow: var(--shadow-md);
+    }
+    .hero-visual img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1200 / 630;
+      object-fit: cover;
+    }
+    .hero-visual-fallback {
+      display: none;
+      padding: 44px 24px;
+      text-align: center;
+      background: linear-gradient(135deg, var(--bg-elevated), var(--bg-subtle));
+      color: var(--text-muted);
+    }
+    .hero-visual.is-missing img { display: none; }
+    .hero-visual.is-missing .hero-visual-fallback { display: block; }
+    .hero-visual-fallback code {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-size: 0.85rem;
+    }
+
+    /* =========================================================
+       共通セクション
+       ========================================================= */
+    section.section {
+      padding: 40px 0;
+    }
+    .section-header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .section-header h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.4rem, 3vw, 1.85rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .section-header p {
+      margin: 0 auto;
+      max-width: 640px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* カードグリッド */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 760px) {
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      background: var(--bg-subtle);
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    /* お悩みリスト */
+    .pain-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .pain-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      margin-top: 8px;
+      flex-shrink: 0;
+    }
+
+    /* 3ステップ */
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    /* =========================================================
+       便利なオプション機能（Helpful Extras）
+       ========================================================= */
+    .extras-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .extras-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .extras-head .card-icon {
+      margin-bottom: 0;
+      flex-shrink: 0;
+    }
+    .extras-head h3 {
+      margin: 0;
+    }
+    .mini-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 2px;
+    }
+    .mini-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .extras-note {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================
+       スクリーンショットギャラリー（Playストア提出用スクショ）
+       ========================================================= */
+    .screenshot-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+    }
+    @media (max-width: 820px) {
+      .screenshot-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 14px;
+        padding-bottom: 10px;
+        -webkit-overflow-scrolling: touch;
+      }
+      .screenshot-card {
+        flex: 0 0 64%;
+        max-width: 240px;
+        scroll-snap-align: center;
+      }
+    }
+    .screenshot-card {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .screenshot-frame {
+      position: relative;
+      border-radius: 22px;
+      padding: 6px;
+      background: linear-gradient(145deg, #334155, #0f172a);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      cursor: zoom-in;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .screenshot-frame:hover {
+      transform: translateY(-3px);
+    }
+    .screenshot-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 9 / 20;
+      object-fit: cover;
+      border-radius: 17px;
+      background: var(--bg-subtle);
+    }
+    .screenshot-fallback {
+      display: none;
+      aspect-ratio: 9 / 20;
+      border-radius: 17px;
+      background: linear-gradient(160deg, var(--bg-elevated), var(--bg-subtle));
+      border: 1px dashed var(--border-strong);
+      padding: 18px 12px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .screenshot-fallback code {
+      display: inline-block;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.72rem;
+      word-break: break-all;
+    }
+    .screenshot-frame.is-missing {
+      cursor: default;
+      background: var(--bg-subtle);
+      padding: 0;
+    }
+    .screenshot-frame.is-missing:hover { transform: none; }
+    .screenshot-frame.is-missing img { display: none; }
+    .screenshot-frame.is-missing .screenshot-fallback { display: flex; }
+    .screenshot-caption {
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    /* 拡大表示モーダル（ライトボックス） */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(15, 23, 42, 0.86);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+    .lightbox.is-open { display: flex; }
+    .lightbox-content {
+      position: relative;
+      max-width: min(420px, 92vw);
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .lightbox-content img {
+      max-width: 100%;
+      max-height: 80vh;
+      border-radius: 18px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
+    }
+    .lightbox-caption {
+      color: #f8fafc;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-align: center;
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(15, 23, 42, 0.7);
+      color: #ffffff;
+      font-size: 1.4rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox-close:hover { background: rgba(255, 255, 255, 0.18); }
+
+    /* =========================================================
+       開発のきっかけ（Story）セクション
+       ========================================================= */
+    .story-card {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+    }
+    .story-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 5px;
+      background: linear-gradient(180deg, var(--c-red), var(--c-yellow), var(--c-green), var(--c-blue), var(--c-purple));
+    }
+    .story-lead {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text);
+      margin: 0 0 14px;
+      line-height: 1.55;
+    }
+    .story-body {
+      display: grid;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+    .story-body p { margin: 0; }
+    .story-signature {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    /* FAQアコーディオン */
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: grid;
+      gap: 12px;
+    }
+    details.faq-item {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    details.faq-item summary {
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 0.98rem;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      flex-shrink: 0;
+      transition: transform 0.15s ease;
+    }
+    details.faq-item[open] summary::after {
+      content: "−";
+      color: var(--accent);
+    }
+    .faq-answer {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+    }
+
+    /* 下部CTAボックス */
+    .cta-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-box::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--c-red), var(--c-yellow), var(--c-green), var(--c-blue), var(--c-purple));
+    }
+    .cta-box h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.35rem, 3vw, 1.75rem);
+      font-weight: 800;
+    }
+    .cta-box p {
+      margin: 0 auto 22px;
+      max-width: 560px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* フッター */
+    .site-footer {
+      margin-top: 48px;
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .footer-links a { color: var(--text-muted); font-weight: 600; }
+    .footer-links a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+
+  <!-- 最上部5色カラーバー -->
+  <div class="color-bar" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- =========================================================
+       ヘッダー
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <!-- ColorApps 公式アイコン（インラインSVG） -->
+        <svg class="brand-icon" viewBox="18 18 72 72" aria-hidden="true">
+          <defs>
+            <clipPath id="brandClip">
+              <rect x="18" y="18" width="72" height="72" rx="16"></rect>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#brandClip)">
+            <rect x="18" y="18" width="72" height="72" fill="#FFFFFF"></rect>
+            <g transform="rotate(0 54 54)"><path fill="#E53935" d="M54,54 L-4.78,-26.90 L112.78,-26.90 Z"></path></g>
+            <g transform="rotate(72 54 54)"><path fill="#FFB300" d="M54,54 L-4.78,-26.90 L112.78,-26.90 Z"></path></g>
+            <g transform="rotate(144 54 54)"><path fill="#43A047" d="M54,54 L-4.78,-26.90 L112.78,-26.90 Z"></path></g>
+            <g transform="rotate(216 54 54)"><path fill="#1E88E5" d="M54,54 L-4.78,-26.90 L112.78,-26.90 Z"></path></g>
+            <g transform="rotate(288 54 54)"><path fill="#AB47BC" d="M54,54 L-4.78,-26.90 L112.78,-26.90 Z"></path></g>
+            <g stroke="#FFFFFF" stroke-width="3.0">
+              <path d="M54,54 L-4.78,-26.90" transform="rotate(0 54 54)"></path>
+              <path d="M54,54 L-4.78,-26.90" transform="rotate(72 54 54)"></path>
+              <path d="M54,54 L-4.78,-26.90" transform="rotate(144 54 54)"></path>
+              <path d="M54,54 L-4.78,-26.90" transform="rotate(216 54 54)"></path>
+              <path d="M54,54 L-4.78,-26.90" transform="rotate(288 54 54)"></path>
+            </g>
+            <g fill="#FFFFFF">
+              <path d="M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z" transform="rotate(0 54 54)"></path>
+              <path d="M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z" transform="rotate(72 54 54)"></path>
+              <path d="M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z" transform="rotate(144 54 54)"></path>
+              <path d="M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z" transform="rotate(216 54 54)"></path>
+              <path d="M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z" transform="rotate(288 54 54)"></path>
+            </g>
+            <circle cx="54" cy="54" r="8.5" fill="#D6D6D6"></circle>
+          </g>
+        </svg>
+        <span>ColorApps</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#screenshots"><span class="lang-ja">画面</span><span class="lang-en">Screenshots</span></a>
+          <a href="#features"><span class="lang-ja">特徴</span><span class="lang-en">Features</span></a>
+          <a href="#story"><span class="lang-ja">開発のきっかけ</span><span class="lang-en">Story</span></a>
+          <a href="#faq"><span class="lang-ja">FAQ</span><span class="lang-en">FAQ</span></a>
+        </nav>
+
+        <button id="langToggle" class="pill-btn" type="button" aria-label="Switch language">
+          <span class="lang-ja">English</span>
+          <span class="lang-en">日本語</span>
+        </button>
+
+        <button id="themeToggle" class="pill-btn" type="button" aria-label="Toggle dark mode">
+          <span id="themeToggleLabel">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- =========================================================
+         1. ファーストビュー（アプリ定義 + バナー画像）
+         ========================================================= -->
+    <section class="hero">
+      <div class="hero-badge">
+        <span class="hero-badge-dot" aria-hidden="true"></span>
+        <span class="lang-ja">Android アプリ検索ツール・Google Play 公開中</span>
+        <span class="lang-en">Android App Finder • Now on Google Play</span>
+      </div>
+
+      <div>
+        <div class="hero-dots" aria-hidden="true">
+          <span style="background: var(--c-red);"></span>
+          <span style="background: var(--c-yellow);"></span>
+          <span style="background: var(--c-green);"></span>
+          <span style="background: var(--c-blue);"></span>
+          <span style="background: var(--c-purple);"></span>
+        </div>
+      </div>
+
+      <h1>
+        <span class="lang-ja">色でアプリを、すぐに見つける</span>
+        <span class="lang-en">Find Apps by Color, Fast</span>
+      </h1>
+
+      <p class="hero-sub">
+        <span class="lang-ja">
+          アプリの名前が思い出せなくても、アプリアイコンの「色」から直感的に探せるAndroidアプリ検索ツール。<br />
+          普段のホーム画面はそのままに、完全オフライン・広告なしで使えます。
+        </span>
+        <span class="lang-en">
+          Can't remember an app's name? Find installed Android apps instantly by their icon color.<br />
+          Keep your favorite home screen — 100% offline, free, and ad-free.
+        </span>
+      </p>
+
+      <div class="chip-row">
+        <span class="chip"><i style="background: var(--c-red);"></i><span class="lang-ja">完全無料</span><span class="lang-en">Free</span></span>
+        <span class="chip"><i style="background: var(--c-yellow);"></i><span class="lang-ja">完全オフライン</span><span class="lang-en">100% Offline</span></span>
+        <span class="chip"><i style="background: var(--c-green);"></i><span class="lang-ja">広告なし・ログイン不要</span><span class="lang-en">No Ads • No Login</span></span>
+        <span class="chip"><i style="background: var(--c-blue);"></i><span class="lang-ja">ホーム画面変更不要</span><span class="lang-en">Keep Your Home Screen</span></span>
+        <span class="chip"><i style="background: var(--c-purple);"></i><span class="lang-ja">軽量 約10MB</span><span class="lang-en">Lightweight ~10MB</span></span>
+      </div>
+
+      <div class="cta-group">
+        <!-- ★ 製品版公開後、URLが正しいか念のためご確認ください -->
+        <a
+          class="btn-primary"
+          href="https://play.google.com/store/apps/details?id=com.kalifutura.colorapps"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+          </svg>
+          <span class="lang-ja">Google Play で入手する</span>
+          <span class="lang-en">Get it on Google Play</span>
+        </a>
+        <a class="btn-secondary" href="#faq">
+          <span class="lang-ja">よくある質問を見る</span>
+          <span class="lang-en">Read FAQ</span>
+        </a>
+      </div>
+
+      <!-- ★ バナー画像エリア（ジェネレーターで書き出した1200×630画像を同じフォルダに配置） -->
+      <figure id="heroVisual" class="hero-visual">
+        <img
+          id="heroBannerImg"
+          src="colorapps-ogp-ja-1200x630.png"
+          data-src-ja="colorapps-ogp-ja-1200x630.png"
+          data-src-en="colorapps-ogp-en-1200x630.png"
+          alt="ColorApps — アイコンの色からアプリをすぐ見つけるAndroidアプリ検索ツールの画面イメージ"
+          width="1200"
+          height="630"
+          loading="eager"
+        />
+        <div class="hero-visual-fallback">
+          <p style="margin: 0; font-weight: 700;">
+            <span class="lang-ja">ここに ColorApps 紹介バナー画像（1200×630）が表示されます</span>
+            <span class="lang-en">Your ColorApps banner image (1200×630) will appear here</span>
+          </p>
+          <p style="margin: 6px 0 0; font-size: 0.85rem;">
+            <span class="lang-ja">ストア素材ジェネレーターで書き出した画像を、この index.html と同じフォルダに置いてください：</span>
+            <span class="lang-en">Place your exported banner image in the same folder as index.html:</span>
+          </p>
+          <code>colorapps-ogp-ja-1200x630.png</code>
+        </div>
+      </figure>
+    </section>
+
+    <!-- =========================================================
+         2. こんなお悩みありませんか？（AI検索で引用されやすいセクション）
+         ========================================================= -->
+    <section class="section" aria-labelledby="problems-title">
+      <div class="section-header">
+        <span class="section-eyebrow">Why ColorApps</span>
+        <h2 id="problems-title">
+          <span class="lang-ja">こんな経験、ありませんか？</span>
+          <span class="lang-en">Sound familiar?</span>
+        </h2>
+        <p>
+          <span class="lang-ja">スマホのアプリが増えるほど、「名前は出てこないのにアイコンの色だけは覚えている」場面が増えていきます。</span>
+          <span class="lang-en">As your app list grows, it's common to remember what an icon looks like long before remembering its name.</span>
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card pain-card">
+          <span class="pain-dot" style="background: var(--c-blue);" aria-hidden="true"></span>
+          <div>
+            <h3>
+              <span class="lang-ja">「あの青いアイコンのアプリ、名前なんだっけ…」</span>
+              <span class="lang-en">"What was the name of that blue icon app?"</span>
+            </h3>
+            <p>
+              <span class="lang-ja">レジ前や移動中に急いで開きたいのに、アプリ名が思い出せず文字検索できない。ColorAppsなら「色」をタップするだけで一発で絞り込めます。</span>
+              <span class="lang-en">Text search fails when you draw a blank on the name. Tap the icon color in ColorApps and spot it immediately.</span>
+            </p>
+          </div>
+        </article>
+
+        <article class="card pain-card">
+          <span class="pain-dot" style="background: var(--c-green);" aria-hidden="true"></span>
+          <div>
+            <h3>
+              <span class="lang-ja">フォルダ分けや五十音順だと探すのが大変</span>
+              <span class="lang-en">Endless scrolling through pages and folders</span>
+            </h3>
+            <p>
+              <span class="lang-ja">めったに使わないアプリをどのフォルダに入れたか忘れてホーム画面を何往復もしてしまう。視覚的な記憶をそのまま頼りにできます。</span>
+              <span class="lang-en">Stop swiping back and forth across crowded home screens and nested folders for rarely used apps.</span>
+            </p>
+          </div>
+        </article>
+
+        <article class="card pain-card">
+          <span class="pain-dot" style="background: var(--c-purple);" aria-hidden="true"></span>
+          <div>
+            <h3>
+              <span class="lang-ja">ホーム画面は変えたくない＆余計な権限が不安</span>
+              <span class="lang-en">Want simplicity without changing your launcher</span>
+            </h3>
+            <p>
+              <span class="lang-ja">ホームアプリを入れ替える大掛かりなカスタマイズは不要。完全オフラインで広告もない、安心して使えるシンプルな検索ツールです。</span>
+              <span class="lang-en">No need to rebuild your home screen or share data online. Open ColorApps only when you need to find an app.</span>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. アプリ画面スクリーンショット（Playストア提出用スクショ5枚を共用）
+         ★ index.html と同じフォルダに screenshot-ja-1 〜 5 / screenshot-en-1 〜 5 を配置
+         ★ .png / .jpg のどちらの拡張子でも自動で読み込むフォールバック付き
+         ========================================================= -->
+    <section id="screenshots" class="section" aria-labelledby="screenshots-title">
+      <div class="section-header">
+        <span class="section-eyebrow">Screenshots</span>
+        <h2 id="screenshots-title">
+          <span class="lang-ja">アプリ画面イメージ</span>
+          <span class="lang-en">App Screenshots</span>
+        </h2>
+        <p>
+          <span class="lang-ja">画像をタップすると大きく表示できます。Google Play 掲載のスクリーンショットと同じ実際の画面です。</span>
+          <span class="lang-en">Tap any screenshot to view it larger. Actual app screens from Google Play.</span>
+        </p>
+      </div>
+
+      <div class="screenshot-grid">
+        <!-- スクショ 1：すべてのアプリ一覧 -->
+        <figure class="screenshot-card">
+          <div class="screenshot-frame" role="button" tabindex="0" aria-label="Screenshot 1: All apps screen">
+            <img
+              class="store-shot"
+              src="screenshot-ja-1.png"
+              data-src-ja="screenshot-ja-1.png"
+              data-src-en="screenshot-en-1.jpg"
+              alt="ColorApps スクリーンショット1：全アプリ一覧と下部のカラー切替バー"
+              data-alt-ja="ColorApps スクリーンショット1：全アプリ一覧と下部のカラー切替バー"
+              data-alt-en="ColorApps Screenshot 1: All apps view with bottom color dots bar"
+              loading="lazy"
+            />
+            <div class="screenshot-fallback">
+              <span style="font-weight: 800;">1. 全アプリ一覧</span>
+              <code>screenshot-ja-1.png</code>
+            </div>
+          </div>
+          <figcaption class="screenshot-caption">
+            <span class="lang-ja">全アプリ一覧＆色ドットですぐ切替</span>
+            <span class="lang-en">All apps with quick color dots</span>
+          </figcaption>
+        </figure>
+
+        <!-- スクショ 2：青の画面 -->
+        <figure class="screenshot-card">
+          <div class="screenshot-frame" role="button" tabindex="0" aria-label="Screenshot 2: Blue icons screen">
+            <img
+              class="store-shot"
+              src="screenshot-ja-2.png"
+              data-src-ja="screenshot-ja-2.png"
+              data-src-en="screenshot-en-2.png"
+              alt="ColorApps スクリーンショット2：青系アイコンを色・明るさ順に表示する画面"
+              data-alt-ja="ColorApps スクリーンショット2：青系アイコンを色・明るさ順に表示する画面"
+              data-alt-en="ColorApps Screenshot 2: Blue icons sorted by hue and brightness"
+              loading="lazy"
+            />
+            <div class="screenshot-fallback">
+              <span style="font-weight: 800;">2. 青の画面</span>
+              <code>screenshot-ja-2.png</code>
+            </div>
+          </div>
+          <figcaption class="screenshot-caption">
+            <span class="lang-ja">青系アイコンを「色・明るさ順」に表示</span>
+            <span class="lang-en">Blue icons sorted by hue &amp; brightness</span>
+          </figcaption>
+        </figure>
+
+        <!-- スクショ 3：カラフルの画面 -->
+        <figure class="screenshot-card">
+          <div class="screenshot-frame" role="button" tabindex="0" aria-label="Screenshot 3: Multicolor icons screen">
+            <img
+              class="store-shot"
+              src="screenshot-ja-3.png"
+              data-src-ja="screenshot-ja-3.png"
+              data-src-en="screenshot-en-3.png"
+              alt="ColorApps スクリーンショット3：多色・カラフルなアイコンをまとめた画面"
+              data-alt-ja="ColorApps スクリーンショット3：多色・カラフルなアイコンをまとめた画面"
+              data-alt-en="ColorApps Screenshot 3: Dedicated group for multicolor icons"
+              loading="lazy"
+            />
+            <div class="screenshot-fallback">
+              <span style="font-weight: 800;">3. カラフルの画面</span>
+              <code>screenshot-ja-3.png</code>
+            </div>
+          </div>
+          <figcaption class="screenshot-caption">
+            <span class="lang-ja">多色・カラフルなアイコンも迷わず一覧</span>
+            <span class="lang-en">Dedicated group for multicolor icons</span>
+          </figcaption>
+        </figure>
+
+        <!-- スクショ 4：アプリ名検索の画面 -->
+        <figure class="screenshot-card">
+          <div class="screenshot-frame" role="button" tabindex="0" aria-label="Screenshot 4: App name search screen">
+            <img
+              class="store-shot"
+              src="screenshot-ja-4.png"
+              data-src-ja="screenshot-ja-4.png"
+              data-src-en="screenshot-en-4.png"
+              alt="ColorApps スクリーンショット4：アプリ名による文字検索画面"
+              data-alt-ja="ColorApps スクリーンショット4：アプリ名による文字検索画面"
+              data-alt-en="ColorApps Screenshot 4: Instant app name text search"
+              loading="lazy"
+            />
+            <div class="screenshot-fallback">
+              <span style="font-weight: 800;">4. アプリ名検索の画面</span>
+              <code>screenshot-ja-4.png</code>
+            </div>
+          </div>
+          <figcaption class="screenshot-caption">
+            <span class="lang-ja">名前が浮かんだら文字検索もすぐ使える</span>
+            <span class="lang-en">Quick text search when you know the name</span>
+          </figcaption>
+        </figure>
+
+        <!-- スクショ 5：操作のヒントの画面 -->
+        <figure class="screenshot-card">
+          <div class="screenshot-frame" role="button" tabindex="0" aria-label="Screenshot 5: Usage tips screen">
+            <img
+              class="store-shot"
+              src="screenshot-ja-5.png"
+              data-src-ja="screenshot-ja-5.png"
+              data-src-en="screenshot-en-5.png"
+              alt="ColorApps スクリーンショット5：操作のヒントと色・明るさ順の図解画面"
+              data-alt-ja="ColorApps スクリーンショット5：操作のヒントと色・明るさ順の図解画面"
+              data-alt-en="ColorApps Screenshot 5: Usage tips and color & brightness order guide"
+              loading="lazy"
+            />
+            <div class="screenshot-fallback">
+              <span style="font-weight: 800;">5. 操作のヒントの画面</span>
+              <code>screenshot-ja-5.png</code>
+            </div>
+          </div>
+          <figcaption class="screenshot-caption">
+            <span class="lang-ja">初めてでも迷わない操作のヒント付き</span>
+            <span class="lang-en">Built-in tips &amp; color order guide</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. 主な特徴
+         ========================================================= -->
+    <section id="features" class="section" aria-labelledby="features-title">
+      <div class="section-header">
+        <span class="section-eyebrow">Features</span>
+        <h2 id="features-title">
+          <span class="lang-ja">ColorApps の4つの特徴</span>
+          <span class="lang-en">Key Features</span>
+        </h2>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-icon" style="color: var(--c-red);" aria-hidden="true">🎨</div>
+          <h3>
+            <span class="lang-ja">色分類 ＋ こだわりの「色・明るさ順」表示</span>
+            <span class="lang-en">Color Grouping + Hue &amp; Brightness Order</span>
+          </h3>
+          <p>
+            <span class="lang-ja">アイコンを色ごとに自動分類するだけでなく、グループ内も名前順ではなく<strong>「色・明るさ順」</strong>に整列。明るい水色から濃い紺色までグラデーションのように並ぶため、名前を忘れていても視覚的な記憶から一目で探せます（もちろん文字でのアプリ名検索にも対応）。</span>
+            <span class="lang-en">Apps aren't just grouped by color — within each group, they're sorted by <strong>hue and brightness</strong> instead of alphabetically. From light sky blue to deep navy, icons flow naturally so your eyes spot the right shade instantly (with app name search ready whenever you need it).</span>
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" style="color: var(--c-blue);" aria-hidden="true">📱</div>
+          <h3>
+            <span class="lang-ja">普段のホーム画面はそのままでOK</span>
+            <span class="lang-en">No Home Screen Replacement</span>
+          </h3>
+          <p>
+            <span class="lang-ja">普段使っているホーム画面の配置やウィジェットを一切変更する必要はありません。アプリが見つからないときだけサッと開いて起動できます。</span>
+            <span class="lang-en">Your existing home screen layout and widgets stay completely untouched. Just open ColorApps whenever you need to locate an app.</span>
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" style="color: var(--c-green);" aria-hidden="true">🔒</div>
+          <h3>
+            <span class="lang-ja">完全オフライン動作・プライバシー保護</span>
+            <span class="lang-en">100% Offline &amp; Private</span>
+          </h3>
+          <p>
+            <span class="lang-ja">インターネット通信を一切行わず、すべて端末内だけで処理が完結します。アカウント登録やログインも不要で、外部へのデータ送信はゼロです。</span>
+            <span class="lang-en">Everything runs locally on your device. No internet connection, no account, no tracking, and zero external data collection.</span>
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" style="color: var(--c-yellow);" aria-hidden="true">⚡</div>
+          <h3>
+            <span class="lang-ja">完全無料・広告なし・約10MBの軽量設計</span>
+            <span class="lang-en">Free, Ad-Free &amp; Lightweight (~10MB)</span>
+          </h3>
+          <p>
+            <span class="lang-ja">探したい瞬間に広告で邪魔されることはありません。ストレージを圧迫しない軽量サイズで、軽快に動作します。</span>
+            <span class="lang-en">No banners, no pop-up ads, and no bloat. At roughly 10MB, it launches fast and stays out of your way.</span>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. 使い方（3ステップ）
+         ========================================================= -->
+    <section id="how-to-use" class="section" aria-labelledby="how-title">
+      <div class="section-header">
+        <span class="section-eyebrow">How It Works</span>
+        <h2 id="how-title">
+          <span class="lang-ja">使い方は3ステップだけ</span>
+          <span class="lang-en">Find Any App in 3 Steps</span>
+        </h2>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="step-num" style="background: var(--c-red);">1</span>
+          <h3>
+            <span class="lang-ja">ColorApps を開く</span>
+            <span class="lang-en">Open ColorApps</span>
+          </h3>
+          <p>
+            <span class="lang-ja">初回起動時に端末内のアプリアイコンの色を自動読み込み。面倒な手動タグ付けや初期設定は不要です。</span>
+            <span class="lang-en">Your installed app icons are automatically sorted by color right on your device — no manual tagging needed.</span>
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="step-num" style="background: var(--c-blue);">2</span>
+          <h3>
+            <span class="lang-ja">思い出した「色」を選ぶ</span>
+            <span class="lang-en">Pick the Icon Color</span>
+          </h3>
+          <p>
+            <span class="lang-ja">赤・黄・緑・青・紫など、探したいアイコンの色のグループをタップすると該当アプリが一覧表示されます。</span>
+            <span class="lang-en">Tap the color group you remember — red, yellow, green, blue, purple, and more — to narrow down the list immediately.</span>
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="step-num" style="background: var(--c-green);">3</span>
+          <h3>
+            <span class="lang-ja">見つけたアプリをタップして起動</span>
+            <span class="lang-en">Tap to Launch</span>
+          </h3>
+          <p>
+            <span class="lang-ja">目的のアイコンを見つけたらそのままタップ。最短数秒でアプリを起動できます。</span>
+            <span class="lang-en">Spot the icon and tap it to launch the app directly in seconds.</span>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. さらに使いやすくする便利な機能（オプション機能・細かい工夫）
+         ========================================================= -->
+    <section id="extras" class="section" aria-labelledby="extras-title">
+      <div class="section-header">
+        <span class="section-eyebrow">Helpful Extras</span>
+        <h2 id="extras-title">
+          <span class="lang-ja">さらに使いやすくする便利な機能</span>
+          <span class="lang-en">Helpful Extras for Everyday Use</span>
+        </h2>
+        <p>
+          <span class="lang-ja">基本は「色で探す」シンプル設計のまま、使い込むほど馴染む並び替えや、あいまいな入力でも見つかる文字検索を備えています。</span>
+          <span class="lang-en">While color-first browsing stays front and center, ColorApps also includes subtle upgrades that adapt to your habits and make name search effortless.</span>
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <!-- カード1：並び替え（色・明るさ順 / 使用頻度順 / 名前順） -->
+        <article class="card extras-card">
+          <div class="extras-head">
+            <div class="card-icon" style="color: var(--c-purple);" aria-hidden="true">✨</div>
+            <h3>
+              <span class="lang-ja">使うほど馴染む「使用頻度順」など3つの並び替え</span>
+              <span class="lang-en">3 Sort Modes, Including Smart Frecency</span>
+            </h3>
+          </div>
+          <p>
+            <span class="lang-ja">基本の「色・明るさ順」に加えて、<strong>「使用頻度順」</strong>と<strong>「名前順」</strong>にも切り替えられます。使用頻度順は、その日よく開くアプリと普段の定番アプリをバランスよく上位に表示し、使わなくなったアプリは時間とともに自然に下がる設計です。</span>
+            <span class="lang-en">Alongside the default Hue &amp; Brightness order, you can switch to <strong>Usage Frequency</strong> or <strong>Alphabetical</strong> sorting. Usage Frequency balances apps you've been opening today with your everyday staples, while gently letting unused apps fade back down over time.</span>
+          </p>
+          <div class="mini-tags">
+            <span class="mini-tag"><span class="lang-ja">色・明るさ順</span><span class="lang-en">Hue &amp; Brightness</span></span>
+            <span class="mini-tag"><span class="lang-ja">使用頻度順（直近＋定番）</span><span class="lang-en">Usage Frequency</span></span>
+            <span class="mini-tag"><span class="lang-ja">名前順</span><span class="lang-en">Alphabetical</span></span>
+          </div>
+          <p class="extras-note">
+            <span class="lang-ja">※ 使用頻度のスコア計算もすべて端末内だけで完結します（外部送信なし）。</span>
+            <span class="lang-en">* All frequency scoring stays 100% on-device with zero data sent online.</span>
+          </p>
+        </article>
+
+        <!-- カード2：あいまいな入力にも強いアプリ名検索 -->
+        <article class="card extras-card">
+          <div class="extras-head">
+            <div class="card-icon" style="color: var(--c-blue);" aria-hidden="true">🔍</div>
+            <h3>
+              <span class="lang-ja">うろ覚えでもヒットする、賢いアプリ名検索</span>
+              <span class="lang-en">Smart, Forgiving App Name Search</span>
+            </h3>
+          </div>
+          <p>
+            <span class="lang-ja">名前の一部や用途が浮かんだときは、文字検索も頼りになります。漢字の読み・濁点なしの入力・かな⇔英語の双方向変換・略称や文字飛ばしはもちろん、「銀行」「地図」「飛行機」「AI」といった<strong>ジャンル名</strong>から関連アプリを探すこともできます。</span>
+            <span class="lang-en">When you recall part of a name or just the app's purpose, built-in text search handles real-world typing effortlessly — supporting CamelCase, initials &amp; abbreviations, skipped letters, accents/symbols, Japanese kana/kanji/romaji cross-search, and <strong>category keywords</strong> like "bank", "map", "flight", or "AI".</span>
+          </p>
+          <div class="mini-tags">
+            <span class="mini-tag"><span class="lang-ja">てんわ → 電話</span><span class="lang-en">yt / ig → YouTube / IG</span></span>
+            <span class="mini-tag"><span class="lang-ja">らいん → LINE</span><span class="lang-en">spfy → Spotify</span></span>
+            <span class="mini-tag"><span class="lang-ja">飛行機 → 航空各社</span><span class="lang-en">flight → Airlines</span></span>
+            <span class="mini-tag"><span class="lang-ja">銀行 / AI → 関連アプリ</span><span class="lang-en">bank / AI → Related apps</span></span>
+          </div>
+          <p class="extras-note">
+            <span class="lang-ja">※ 辞書は初回検索時のみ読み込むため、アプリ起動の軽さはそのままです。</span>
+            <span class="lang-en">* Dictionaries load lazily on first search, keeping app startup instant.</span>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. 開発のきっかけ（Story）
+         ========================================================= -->
+    <section id="story" class="section" aria-labelledby="story-title">
+      <div class="section-header">
+        <span class="section-eyebrow">Developer Story</span>
+        <h2 id="story-title">
+          <span class="lang-ja">開発のきっかけ</span>
+          <span class="lang-en">Why I Built ColorApps</span>
+        </h2>
+      </div>
+
+      <article class="story-card">
+        <p class="story-lead">
+          <span class="lang-ja">「機種変更したら、毎日頼っていた『色で探す』機能がなくなってしまった」</span>
+          <span class="lang-en">"I switched phones and realized the color-search feature I relied on every day was gone."</span>
+        </p>
+
+        <div class="story-body">
+          <div class="lang-ja" style="display: grid; gap: 12px;">
+            <p>
+              以前使っていた Xiaomi のスマートフォン（Redmi Note）には、アプリアイコンを色ごとに分類してくれる標準機能があり、名前がパッと出てこないアプリを探すときにとても重宝していました。
+            </p>
+            <p>
+              てっきり Android 共通の機能だと思っていたのですが、Google Pixel に買い替えたところその機能がなくなり、初めて機種独自のものだったと気づきました。Google Play ストアで代わりのアプリを探してみても、普段のホーム画面は変えずに「色からシンプルに探せる」理想のものが見つからず、「それなら自分で作ってしまおう」と開発をスタートしました。
+            </p>
+            <p>
+              以前の機能も便利だった一方で、使っていて気になっていた点もありました。特に、色グループの中が「アプリ名順」で並ぶ仕様は、そもそも名前を忘れたアプリを色で探しているときの感覚と合わず、「似た色味や明るさごとに並んでくれたらもっと探しやすいのに」と感じていました。
+            </p>
+            <p>
+              そこで ColorApps では、人の直感に近い色分類にくわえ、表示順にも<strong>「色・明るさ順」</strong>を取り入れました。明るい色から濃い色へと自然につながる並びと、カラフルなアイコンのまとめ表示、迷わず使えるシンプルな操作感にこだわって仕上げています。同じように「色でアプリを探したい」と感じている方の毎日を、少しでも快適にできたら嬉しいです。
+            </p>
+          </div>
+
+          <div class="lang-en" style="display: grid; gap: 12px;">
+            <p>
+              On my previous Xiaomi phone (Redmi Note), there was a built-in feature that grouped app icons by color. I relied on it constantly whenever I couldn't recall an app's name.
+            </p>
+            <p>
+              I had always assumed it was a standard Android feature — until I switched to a Google Pixel and suddenly realized it was gone. When I searched Google Play for a replacement that let me keep my existing home screen while simply finding apps by icon color, I couldn't find quite what I wanted. So I decided to build it myself.
+            </p>
+            <p>
+              While the original feature was handy, a few details had always bugged me. In particular, sorting apps alphabetically inside each color group felt unnatural when the whole point was looking for an app whose name I couldn't remember.
+            </p>
+            <p>
+              That's why ColorApps introduces <strong>hue and brightness sorting</strong> alongside refined color classification — arranging icons visually from lighter to deeper shades, with a dedicated group for colorful icons and a clean, completely offline interface. I hope it makes finding apps a little easier for anyone else who relies on color memory on Pixel or any other Android phone.
+            </p>
+          </div>
+        </div>
+
+        <div class="story-signature">
+          <span>— <strong>kalifutura</strong> <span class="lang-ja">（ColorApps 開発者）</span><span class="lang-en">(Creator of ColorApps)</span></span>
+        </div>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         8. よくある質問（FAQ：SEO / LLMO 強化セクション）
+         ========================================================= -->
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="section-header">
+        <span class="section-eyebrow">FAQ</span>
+        <h2 id="faq-title">
+          <span class="lang-ja">よくある質問</span>
+          <span class="lang-en">Frequently Asked Questions</span>
+        </h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>
+            <span class="lang-ja">Q. アプリの名前を完全に忘れてしまっても探せますか？</span>
+            <span class="lang-en">Q. Can I find an app even if I completely forgot its name?</span>
+          </summary>
+          <div class="faq-answer">
+            <span class="lang-ja">はい。アプリアイコンを色ごとに分類したうえで、グループ内も「色・明るさ順」に並べて表示するため、アプリ名が一文字も思い出せないときでも「明るい青」「濃い緑」「カラフル」といった視覚的な記憶から素早く見つけられます。名前の一部や「銀行」「地図」「飛行機」のようなジャンル名が浮かんだときは、そのまま文字検索も使えます。</span>
+            <span class="lang-en">Yes. ColorApps groups apps by icon color and sorts each group by hue and brightness, so you can locate an app purely from visual memory — like light blue, deep green, or colorful — without typing a single letter. If you recall part of the name or category (such as "bank", "map", or "flight"), quick text search is also built in.</span>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-ja">Q. 普段使っているホーム画面の配置は変わってしまいますか？</span>
+            <span class="lang-en">Q. Will this change or replace my current home screen?</span>
+          </summary>
+          <div class="faq-answer">
+            <span class="lang-ja">いいえ、変わりません。ホーム画面全体を置き換えるランチャーではなく、普段の画面はそのままに「探したいときだけ開く」独立したアプリ検索ツールとして動作します。</span>
+            <span class="lang-en">No. ColorApps does not replace your default launcher. Your home screen stays exactly as it is, and you simply open ColorApps whenever you want to find an app.</span>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-ja">Q. インターネット接続や会員登録は必要ですか？</span>
+            <span class="lang-en">Q. Does it require an internet connection or an account?</span>
+          </summary>
+          <div class="faq-answer">
+            <span class="lang-ja">不要です。完全オフラインで動作し、端末内のアプリ一覧や使用頻度順の記録、文字検索の処理もすべて端末内だけで完結します。外部サーバーへデータを送信することは一切ありません。詳しくはプライバシーポリシーをご覧ください。</span>
+            <span class="lang-en">Not at all. ColorApps works 100% offline with no login required. Your installed app list, usage frequency scores, and search matching all stay strictly on your device and are never transmitted externally.</span>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-ja">Q. 料金はかかりますか？広告は表示されますか？</span>
+            <span class="lang-en">Q. Is ColorApps free? Are there any ads?</span>
+          </summary>
+          <div class="faq-answer">
+            <span class="lang-ja">完全無料で、広告表示も一切ありません。</span>
+            <span class="lang-en">ColorApps is completely free and has zero ads.</span>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-ja">Q. どんな人におすすめですか？</span>
+            <span class="lang-en">Q. Who is ColorApps best for?</span>
+          </summary>
+          <div class="faq-answer">
+            <span class="lang-ja">文字より色や見た目でアプリを覚えている方、インストールしているアプリが増えて探すのに時間がかかる方、広告や余計な機能がないシンプルなAndroidアプリ検索ツールを探している方におすすめです。</span>
+            <span class="lang-en">Anyone who remembers apps visually by icon color, has dozens of installed apps, or wants a fast, distraction-free, offline Android app finder.</span>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-ja">Q. Pixel や Galaxy など、どのメーカーの Android スマホでも使えますか？</span>
+            <span class="lang-en">Q. Does it work on Google Pixel, Samsung Galaxy, and other Android phones?</span>
+          </summary>
+          <div class="faq-answer">
+            <span class="lang-ja">はい。Google Pixel、Galaxy、Xperia、AQUOS など、メーカーを問わず幅広い Android 端末でご利用いただけます。</span>
+            <span class="lang-en">Yes. ColorApps works across a wide range of Android devices, including Google Pixel, Samsung Galaxy, Xperia, and more.</span>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-ja">Q. 対応OSを教えてください。</span>
+            <span class="lang-en">Q. Which platforms are supported?</span>
+          </summary>
+          <div class="faq-answer">
+            <span class="lang-ja">Android端末に対応しています（Google Play ストアよりダウンロードできます）。</span>
+            <span class="lang-en">ColorApps is available for Android devices via Google Play.</span>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. 下部ダウンロードCTA
+         ========================================================= -->
+    <section class="section">
+      <div class="cta-box">
+        <h2>
+          <span class="lang-ja">色の記憶で、アプリ探しをもっとラクに。</span>
+          <span class="lang-en">Find your apps at a glance.</span>
+        </h2>
+        <p>
+          <span class="lang-ja">完全無料・完全オフライン・広告なし。ホーム画面を変えずに、今すぐお試しいただけます。</span>
+          <span class="lang-en">Free, 100% offline, and ad-free. Try ColorApps on Android without touching your home screen.</span>
+        </p>
+        <a
+          class="btn-primary"
+          href="https://play.google.com/store/apps/details?id=com.kalifutura.colorapps"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="lang-ja">Google Play で ColorApps を見る</span>
+          <span class="lang-en">View ColorApps on Google Play</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       フッター
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ColorApps</strong> — Developed by <span>kalifutura</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://play.google.com/store/apps/details?id=com.kalifutura.colorapps" target="_blank" rel="noopener noreferrer">
+          Google Play
+        </a>
+        <a href="https://kalifutura.github.io/colorapps-privacy/" target="_blank" rel="noopener noreferrer">
+          <span class="lang-ja">プライバシーポリシー</span>
+          <span class="lang-en">Privacy Policy</span>
+        </a>
+        <!-- ★ お問い合わせ先（必要に応じて開発者用メールアドレスやGoogle Playサポートへ変更） -->
+        <a href="https://github.com/kalifutura" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- スクリーンショット拡大モーダル -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close">×</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const langToggle = document.getElementById('langToggle');
+      const themeToggle = document.getElementById('themeToggle');
+      const themeToggleLabel = document.getElementById('themeToggleLabel');
+      const heroVisual = document.getElementById('heroVisual');
+      const heroBannerImg = document.getElementById('heroBannerImg');
+      const storeShotImgs = document.querySelectorAll('.store-shot');
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const lightboxClose = document.getElementById('lightboxClose');
+
+      const PAGE_TITLES = {
+        ja: 'ColorApps — 色でアプリを、すぐに見つける｜完全オフライン・広告なしのAndroidアプリ検索ツール',
+        en: 'ColorApps — Find Apps by Color, Fast | 100% Offline, Ad-Free Android App Finder'
+      };
+
+      // =========================================================
+      // 1. 言語切り替え（ブラウザ言語の自動判定 + 手動切替）
+      // =========================================================
+      function updateBannerForLang(lang) {
+        if (!heroBannerImg) return;
+        const preferredSrc = lang === 'en'
+          ? heroBannerImg.dataset.srcEn
+          : heroBannerImg.dataset.srcJa;
+        const fallbackSrc = heroBannerImg.dataset.srcJa;
+
+        heroVisual.classList.remove('is-missing');
+        heroBannerImg.dataset.triedFallback = 'false';
+
+        heroBannerImg.onerror = function () {
+          // 英語版画像が無い場合は日本語版画像へ自動フォールバックし、それも無ければプレースホルダー表示
+          if (heroBannerImg.dataset.triedFallback !== 'true' && heroBannerImg.getAttribute('src') !== fallbackSrc) {
+            heroBannerImg.dataset.triedFallback = 'true';
+            heroBannerImg.setAttribute('src', fallbackSrc);
+          } else {
+            heroVisual.classList.add('is-missing');
+          }
+        };
+
+        heroBannerImg.setAttribute('src', preferredSrc);
+        heroBannerImg.setAttribute(
+          'alt',
+          lang === 'en'
+            ? 'ColorApps — Find Android apps fast by icon color'
+            : 'ColorApps — アイコンの色からアプリをすぐ見つけるAndroidアプリ検索ツールの画面イメージ'
+        );
+      }
+
+      function swapImageExt(path) {
+        if (!path) return null;
+        if (/\.png$/i.test(path)) return path.replace(/\.png$/i, '.jpg');
+        if (/\.jpe?g$/i.test(path)) return path.replace(/\.jpe?g$/i, '.png');
+        return null;
+      }
+
+      function buildShotCandidates(preferredSrc, fallbackSrc) {
+        const candidates = [];
+        function pushUnique(src) {
+          if (src && candidates.indexOf(src) === -1) candidates.push(src);
+        }
+        pushUnique(preferredSrc);
+        pushUnique(swapImageExt(preferredSrc));
+        pushUnique(fallbackSrc);
+        pushUnique(swapImageExt(fallbackSrc));
+        return candidates;
+      }
+
+      function updateScreenshotsForLang(lang) {
+        storeShotImgs.forEach(function (img) {
+          const frame = img.closest('.screenshot-frame');
+          const preferredSrc = lang === 'en' ? img.dataset.srcEn : img.dataset.srcJa;
+          const fallbackSrc = img.dataset.srcJa;
+          const candidates = buildShotCandidates(preferredSrc, fallbackSrc);
+          let attemptIndex = 0;
+
+          frame.classList.remove('is-missing');
+
+          img.onerror = function () {
+            attemptIndex += 1;
+            if (attemptIndex < candidates.length) {
+              img.setAttribute('src', candidates[attemptIndex]);
+            } else {
+              frame.classList.add('is-missing');
+            }
+          };
+
+          const altText = lang === 'en' ? img.dataset.altEn : img.dataset.altJa;
+          if (altText) img.setAttribute('alt', altText);
+          img.setAttribute('src', candidates[0]);
+        });
+      }
+
+      function applyLang(lang) {
+        const safeLang = lang === 'en' ? 'en' : 'ja';
+        root.setAttribute('lang', safeLang);
+        root.setAttribute('data-lang', safeLang);
+        document.title = PAGE_TITLES[safeLang];
+        updateBannerForLang(safeLang);
+        updateScreenshotsForLang(safeLang);
+        try {
+          localStorage.setItem('colorapps_lang', safeLang);
+        } catch (_) {}
+      }
+
+      // =========================================================
+      // スクリーンショット拡大（ライトボックス）
+      // =========================================================
+      function openLightbox(frame) {
+        if (!frame || frame.classList.contains('is-missing')) return;
+        const img = frame.querySelector('img');
+        const card = frame.closest('.screenshot-card');
+        const lang = root.getAttribute('data-lang') === 'en' ? 'en' : 'ja';
+        const captionEl = card ? card.querySelector('.screenshot-caption .lang-' + lang) : null;
+
+        lightboxImg.src = img.currentSrc || img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = captionEl ? captionEl.textContent : '';
+        lightbox.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('.screenshot-frame').forEach(function (frame) {
+        frame.addEventListener('click', function () { openLightbox(frame); });
+        frame.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openLightbox(frame);
+          }
+        });
+      });
+
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && lightbox.classList.contains('is-open')) {
+          closeLightbox();
+        }
+      });
+
+      // 初期言語の決定（URLパラメータ ?lang=en → 保存値 → ブラウザ言語）
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get('lang');
+      let savedLang = null;
+      try { savedLang = localStorage.getItem('colorapps_lang'); } catch (_) {}
+      const browserIsEn = (navigator.language || '').toLowerCase().startsWith('en');
+      const initialLang = (urlLang === 'en' || urlLang === 'ja')
+        ? urlLang
+        : (savedLang || (browserIsEn ? 'en' : 'ja'));
+
+      applyLang(initialLang);
+
+      langToggle.addEventListener('click', function () {
+        const next = root.getAttribute('data-lang') === 'ja' ? 'en' : 'ja';
+        applyLang(next);
+      });
+
+      // =========================================================
+      // 2. ダークモード切り替え（OS設定連動 + 手動切替）
+      // =========================================================
+      const darkMedia = window.matchMedia('(prefers-color-scheme: dark)');
+
+      function getCurrentTheme() {
+        const explicit = root.getAttribute('data-theme');
+        if (explicit === 'dark' || explicit === 'light') return explicit;
+        return darkMedia.matches ? 'dark' : 'light';
+      }
+
+      function syncThemeIcon() {
+        const isDark = getCurrentTheme() === 'dark';
+        themeToggleLabel.textContent = isDark ? '☀️' : '🌙';
+      }
+
+      try {
+        const savedTheme = localStorage.getItem('colorapps_theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          root.setAttribute('data-theme', savedTheme);
+        }
+      } catch (_) {}
+
+      syncThemeIcon();
+
+      themeToggle.addEventListener('click', function () {
+        const nextTheme = getCurrentTheme() === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', nextTheme);
+        try {
+          localStorage.setItem('colorapps_theme', nextTheme);
+        } catch (_) {}
+        syncThemeIcon();
+      });
+
+      if (darkMedia.addEventListener) {
+        darkMedia.addEventListener('change', syncThemeIcon);
+      }
+    })();
+  </script>
+</body>
+</html>
