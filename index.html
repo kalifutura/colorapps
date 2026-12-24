@@ -15,6 +15,9 @@
   <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0F172A" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://kalifutura.github.io/colorapps/" />
+  <link rel="alternate" hreflang="ja" href="https://kalifutura.github.io/colorapps/" />
+  <link rel="alternate" hreflang="en" href="https://kalifutura.github.io/colorapps/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://kalifutura.github.io/colorapps/" />
 
   <!-- =========================================================
        OGP / SNSシェア設定（Reddit・X・LINE・note等でカード表示）
@@ -25,7 +28,8 @@
   <meta property="og:title" content="ColorApps — 色でアプリを、すぐに見つける | Find Apps by Color, Fast" />
   <meta property="og:description" content="アプリ名を忘れてもアイコンの色からすぐ探せる、完全オフライン・広告なしのAndroidアプリ検索ツール。100% offline, ad-free Android app finder by icon color." />
   <meta property="og:url" content="https://kalifutura.github.io/colorapps/" />
-  <meta property="og:image" content="https://kalifutura.github.io/colorapps/colorapps-ogp-ja-1200x630.png" />
+  <meta property="og:image" content="https://kalifutura.github.io/colorapps/colorapps-ogp-ja-share.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="ColorApps — アイコンの色からアプリを探せるAndroidアプリ検索ツール" />
@@ -36,7 +40,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ColorApps — 色でアプリを、すぐに見つける | Find Apps by Color, Fast" />
   <meta name="twitter:description" content="完全オフライン・広告なし・ホーム画面変更不要。アイコンの色から直感的に探せるAndroidアプリ検索ツール。" />
-  <meta name="twitter:image" content="https://kalifutura.github.io/colorapps/colorapps-ogp-ja-1200x630.png" />
+  <meta name="twitter:image" content="https://kalifutura.github.io/colorapps/colorapps-ogp-ja-share.jpg" />
 
   <!-- ファビコン（Adaptive Iconと同一デザインをインラインSVGで生成） -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='18 18 72 72'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Crect x='18' y='18' width='72' height='72' rx='16'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23c)'%3E%3Crect x='18' y='18' width='72' height='72' fill='%23FFF'/%3E%3Cg transform='rotate(0 54 54)'%3E%3Cpath fill='%23E53935' d='M54,54 L-4.78,-26.90 L112.78,-26.90 Z'/%3E%3C/g%3E%3Cg transform='rotate(72 54 54)'%3E%3Cpath fill='%23FFB300' d='M54,54 L-4.78,-26.90 L112.78,-26.90 Z'/%3E%3C/g%3E%3Cg transform='rotate(144 54 54)'%3E%3Cpath fill='%2343A047' d='M54,54 L-4.78,-26.90 L112.78,-26.90 Z'/%3E%3C/g%3E%3Cg transform='rotate(216 54 54)'%3E%3Cpath fill='%231E88E5' d='M54,54 L-4.78,-26.90 L112.78,-26.90 Z'/%3E%3C/g%3E%3Cg transform='rotate(288 54 54)'%3E%3Cpath fill='%23AB47BC' d='M54,54 L-4.78,-26.90 L112.78,-26.90 Z'/%3E%3C/g%3E%3Cg stroke='%23FFF' stroke-width='3'%3E%3Cpath d='M54,54 L-4.78,-26.90' transform='rotate(0 54 54)'/%3E%3Cpath d='M54,54 L-4.78,-26.90' transform='rotate(72 54 54)'/%3E%3Cpath d='M54,54 L-4.78,-26.90' transform='rotate(144 54 54)'/%3E%3Cpath d='M54,54 L-4.78,-26.90' transform='rotate(216 54 54)'/%3E%3Cpath d='M54,54 L-4.78,-26.90' transform='rotate(288 54 54)'/%3E%3C/g%3E%3Cg fill='%23FFF'%3E%3Cpath d='M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z' transform='rotate(0 54 54)'/%3E%3Cpath d='M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z' transform='rotate(72 54 54)'/%3E%3Cpath d='M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z' transform='rotate(144 54 54)'/%3E%3Cpath d='M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z' transform='rotate(216 54 54)'/%3E%3Cpath d='M54,54 Q41.15,40.69 54,31 Q66.85,40.69 54,54 Z' transform='rotate(288 54 54)'/%3E%3C/g%3E%3Ccircle cx='54' cy='54' r='8.5' fill='%23D6D6D6'/%3E%3C/g%3E%3C/svg%3E" />
@@ -937,6 +941,62 @@
       font-size: 0.95rem;
     }
 
+    /* 下部シェアエリア */
+    .cta-share {
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    .cta-share-label {
+      margin: 0 0 12px !important;
+      max-width: none !important;
+      font-size: 0.82rem !important;
+      font-weight: 700;
+      color: var(--text-muted) !important;
+    }
+    .share-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    }
+    .share-btn:hover {
+      background: var(--bg-elevated);
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .share-btn:active {
+      transform: translateY(0);
+    }
+    .share-btn svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+    .share-status {
+      margin: 10px auto 0 !important;
+      min-height: 1.3em;
+      font-size: 0.8rem !important;
+      font-weight: 700;
+      color: var(--accent) !important;
+    }
+
     /* フッター */
     .site-footer {
       margin-top: 48px;
@@ -1674,6 +1734,36 @@
           <span class="lang-ja">Google Play で ColorApps を見る</span>
           <span class="lang-en">View ColorApps on Google Play</span>
         </a>
+
+        <div class="cta-share" aria-label="Share this page">
+          <p class="cta-share-label">
+            <span class="lang-ja">このページをシェアする</span>
+            <span class="lang-en">Share this page</span>
+          </p>
+          <div class="share-actions">
+            <button id="shareNativeBtn" class="share-btn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+              <span class="lang-ja">シェア</span>
+              <span class="lang-en">Share</span>
+            </button>
+
+            <button id="copyUrlBtn" class="share-btn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+              <span class="lang-ja">URLをコピー</span>
+              <span class="lang-en">Copy link</span>
+            </button>
+          </div>
+          <p id="shareStatus" class="share-status" role="status" aria-live="polite"></p>
+        </div>
       </div>
     </section>
 
@@ -1915,6 +2005,99 @@
       if (darkMedia.addEventListener) {
         darkMedia.addEventListener('change', syncThemeIcon);
       }
+
+      // =========================================================
+      // 3. シェア・URLコピー（表示言語に応じてURLを自動切替）
+      // =========================================================
+      const shareNativeBtn = document.getElementById('shareNativeBtn');
+      const copyUrlBtn = document.getElementById('copyUrlBtn');
+      const shareStatus = document.getElementById('shareStatus');
+      let shareStatusTimer = null;
+
+      function getSharePayload() {
+        const isEn = root.getAttribute('data-lang') === 'en';
+        if (isEn) {
+          return {
+            title: 'ColorApps — Find Apps by Color, Fast',
+            text: "Can't remember an app's name? Find installed Android apps instantly by icon color — 100% offline, free, and ad-free.",
+            url: 'https://kalifutura.github.io/colorapps/en/'
+          };
+        }
+        return {
+          title: 'ColorApps — 色でアプリを、すぐに見つける',
+          text: 'アプリの名前が思い出せなくても、アイコンの色からすぐ探せるAndroidアプリ検索ツール「ColorApps」（無料・広告なし・完全オフライン）',
+          url: 'https://kalifutura.github.io/colorapps/'
+        };
+      }
+
+      function showShareStatus(message) {
+        if (!shareStatus) return;
+        shareStatus.textContent = message;
+        if (shareStatusTimer) clearTimeout(shareStatusTimer);
+        shareStatusTimer = setTimeout(function () {
+          shareStatus.textContent = '';
+        }, 2800);
+      }
+
+      async function copyTextToClipboard(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.top = '-9999px';
+        document.body.appendChild(textarea);
+        textarea.select();
+        let ok = false;
+        try {
+          ok = document.execCommand('copy');
+        } catch (_) {
+          ok = false;
+        }
+        document.body.removeChild(textarea);
+        return ok;
+      }
+
+      async function handleCopyUrl() {
+        const payload = getSharePayload();
+        const isEn = root.getAttribute('data-lang') === 'en';
+        try {
+          const ok = await copyTextToClipboard(payload.url);
+          if (ok) {
+            showShareStatus(isEn ? 'Link copied!' : 'URLをコピーしました');
+          } else {
+            showShareStatus(isEn ? 'Could not copy automatically.' : 'コピーできませんでした');
+          }
+        } catch (_) {
+          showShareStatus(isEn ? 'Could not copy automatically.' : 'コピーできませんでした');
+        }
+      }
+
+      if (shareNativeBtn) {
+        shareNativeBtn.addEventListener('click', async function () {
+          const payload = getSharePayload();
+          if (navigator.share) {
+            try {
+              await navigator.share(payload);
+              return;
+            } catch (err) {
+              if (err && err.name === 'AbortError') return;
+            }
+          }
+          await handleCopyUrl();
+        });
+      }
+
+      if (copyUrlBtn) {
+        copyUrlBtn.addEventListener('click', handleCopyUrl);
+      }
+
+      langToggle.addEventListener('click', function () {
+        if (shareStatus) shareStatus.textContent = '';
+      });
     })();
   </script>
 </body>
